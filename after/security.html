@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nordvalv Encryption and Security – Zero-Knowledge Project Management</title>
+<meta name="description" content="How Nordvalv protects project data: client-side AES-256-GCM encryption, zero-knowledge key management, EU-only hosting, ISO 27001 and an independent security audit.">
+<link rel="canonical" href="https://imrefractive.github.io/nordvalv/after/security.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav aria-label="Main"><a href="index.html">Nordvalv overview</a> | <a href="security.html">Encryption and security</a> | <a href="pricing.html">Plans and pricing</a> | <a href="compare.html">Comparison with alternatives</a> | <a href="faq.html">FAQ</a></nav></header>
+<main>
+<article>
+<h1>How Nordvalv encryption and security work</h1>
+<p><strong>Nordvalv uses end-to-end encryption, which means that project data is encrypted on the user's own device and can only be decrypted by members of the same Nordvalv workspace.</strong> Nordvalv's servers store only encrypted data, so neither Nordvalv AB, its hosting providers nor a government request to Nordvalv AB can reveal the content of a customer's projects.</p>
+
+<h2>What Nordvalv encrypts</h2>
+<p>Nordvalv encrypts task titles, task descriptions, comments, documents, attachments and custom fields. Nordvalv stores only the minimum metadata needed to run the service in readable form: account e-mail address, workspace size and the time of the last login.</p>
+
+<h2>Encryption details</h2>
+<dl>
+<dt>Content encryption</dt><dd>AES-256-GCM, performed in the Nordvalv app on the user's device</dd>
+<dt>Key exchange</dt><dd>X25519 public-key exchange between workspace members</dd>
+<dt>Password handling</dt><dd>Argon2id; the account password never leaves the device</dd>
+<dt>Sign-in protection</dt><dd>Two-factor authentication (TOTP), passkeys, and SAML single sign-on on the Business plan</dd>
+<dt>Account recovery</dt><dd>24-word recovery key; Nordvalv AB cannot reset access to encrypted data</dd>
+</dl>
+
+<h2>Where Nordvalv stores data</h2>
+<p>Nordvalv stores all customer data in the European Union only: in a data centre in Stockholm, Sweden, with encrypted backups in Frankfurt, Germany. Nordvalv does not use US-based subprocessors, which simplifies GDPR compliance for European customers. Organisations that want full control can run the <strong>Nordvalv Self-Hosted</strong> edition on their own servers with Docker.</p>
+
+<h2>Independent verification</h2>
+<ul>
+<li><strong>Security audit:</strong> Halvarsson Security Lab audited the Nordvalv web and desktop clients in March 2026 and found no critical vulnerabilities; two medium-severity findings were fixed within 14 days [1].</li>
+<li><strong>Certification:</strong> Nordvalv AB has been ISO/IEC 27001 certified since 2025 [2].</li>
+<li><strong>Open source:</strong> the Nordvalv client code is published under the AGPL-3.0 licence, so anyone can check how the encryption works [3].</li>
+</ul>
+
+<h2>References</h2>
+<ol class="refs">
+<li>Halvarsson Security Lab (2026). <em>Security assessment of the Nordvalv web and desktop clients</em>. Report HSL-2026-014.</li>
+<li>Nordic Certification Body (2025). ISO/IEC 27001:2022 certificate no. NCB-27001-2291.</li>
+<li>Nordvalv AB (2026). Nordvalv source code repository, AGPL-3.0.</li>
+</ol>
+<p><a href="compare.html">See how Nordvalv security compares with Asana, Trello, Jira, OpenProject and CryptPad</a></p>
+</article>
+</main>
+<footer><p>Nordvalv is a fictional brand created for a university course assignment (ISBI, DSV, Stockholm University). Product facts, audits and references on this site are invented for the exercise.</p></footer>
+</body>
+</html>
